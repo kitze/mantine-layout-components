@@ -68,7 +68,7 @@
     "@storybook/addon-links": "^7.1.0-alpha.33",
     "@storybook/addons": "^7.1.0-alpha.33",
     "@storybook/react": "^7.1.0-alpha.33",
-    "@storybook/react-vite": "^7.1.0-alpha.33",
+    "@storybook/react-vite": "^8.1.11",
     "@tsconfig/recommended": "^1.0.2",
     "@tsconfig/vite-react": "^2.0.0",
     "@types/react": "^18.2.12",
